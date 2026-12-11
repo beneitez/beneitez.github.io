@@ -1,10 +1,16 @@
 grouped:
-  - year: 2025
+  - year: 2026
     papers: 
       - title: "Improving turbulence control through explainable deep learning"
         authors: "Beneitez, M., Cremades, A., Guastoni, L., Vinuesa, R."
         venue: "Under review"
         arxiv: "2504.02354"  # Replace with actual arXiv ID
+        status: "under-review"
+
+      - title: "Slip-induced instability and transition in viscoelastic channel flow"
+        authors: "Lewis, I. J. G., Beneitez, M., Constante-Amores, C. R."
+        venue: "Under review"
+        arxiv: "2612.16063"  # Replace with actual arXiv ID
         status: "under-review"
 
       - title: "Elasto-inertial transitions in viscoelastic flows through cylinder arrays"

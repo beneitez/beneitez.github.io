@@ -4,8 +4,7 @@ title: 'News and Meetings'
 ---
 
 This has hapened recently:
-
-- 7th September 2026. [Lucy Cunliffe](/people/) joins as a PhD student with [Jack King](https://research.manchester.ac.uk/en/persons/jack.king), and [Miguel Beneitez](/people/). Welcome!
+- 11th Dec 2026. Our [preprint](https://arxiv.org/abs/2612.16063) on the effect of slip in viscoelastic channel flow is now available on arXiv.
 
 - 25th July 2026. We have been awarded a Royal Society International Exchange Grant to work together with Prof. Alec Linot at the University of Massachussetts Amherst.
 
